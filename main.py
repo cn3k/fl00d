@@ -101,7 +101,7 @@ def confirm_authorization(args):
               f"only if you own it or have explicit permission to test it.")
         return False
     print(f"[!] Non-local target: {host}")
-    answer = input(f:"type the hostname to confirm you are authorized to test it: ").strip()
+    answer = input(f"type the hostname to confirm you are authorized to test it: ").strip()
     if answer != host:
         print("[!] confirmation did not match. aborting...")
         return False
